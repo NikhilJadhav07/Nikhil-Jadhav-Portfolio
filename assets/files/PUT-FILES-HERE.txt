@@ -1,0 +1,3 @@
+Nikhil_Jadhav_Resume.pdf   <- the only file still to add here (powers the "Download resume" button)
+
+Certificates, project screenshots, the NIKHIL logo and skill logos are already in assets/img/.
